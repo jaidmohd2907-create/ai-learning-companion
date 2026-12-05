@@ -16,7 +16,7 @@ import { geminiLLM } from "./_lib/gemini";
 import { rateLimit } from "./_lib/rateLimit";
 import { signState, verifyState, TokenError } from "./_lib/stateToken";
 
-export const config = { runtime: "nodejs20.x" };
+
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
   res.setHeader("Cache-Control", "no-store, max-age=0");
