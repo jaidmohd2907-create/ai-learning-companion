@@ -12,7 +12,7 @@ import { publicAiConfig } from "./_lib/config";
 import { probeGemini } from "./_lib/gemini";
 import { rateLimit } from "./_lib/rateLimit";
 
-export const config = { runtime: "nodejs20.x" };
+
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
   res.setHeader("Cache-Control", "no-store, max-age=0");
